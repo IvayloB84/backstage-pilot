@@ -1237,35 +1237,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage-community/plugin-auth-backend-module-keycloak-provider@npm:^0.6.0":
-  version: 0.6.0
-  resolution: "@backstage-community/plugin-auth-backend-module-keycloak-provider@npm:0.6.0"
+"@backstage-community/plugin-auth-backend-module-keycloak-provider@npm:^0.6.1":
+  version: 0.6.1
+  resolution: "@backstage-community/plugin-auth-backend-module-keycloak-provider@npm:0.6.1"
   dependencies:
     "@backstage/backend-plugin-api": "npm:^1.10.0"
     "@backstage/plugin-auth-node": "npm:^0.7.4"
     jose: "npm:^5.0.0"
     openid-client: "npm:^5.6.5"
     zod: "npm:^3.25.76 || ^4.0.0"
-  checksum: 10c0/9c5e4d343a906308a3902964f4fca9e8e7329002c210e82a3bea5c7d7b89faa710004538616edf9d93cf5044ee9f163352f1169a9fdaf96da326fc13e894657e
+  checksum: 10c0/6859479b0a8a8b82385fda375cc9a1e9afb4d0250d8666a6d41b6f68ed521631d07bbdf3efd94facd2023487bccd2cb7e7f02261cef9f3ef99527dcbcf3972bf
   languageName: node
   linkType: hard
 
-"@backstage-community/plugin-catalog-backend-module-keycloak@npm:3.23.1":
-  version: 3.23.1
-  resolution: "@backstage-community/plugin-catalog-backend-module-keycloak@npm:3.23.1"
+"@backstage-community/plugin-catalog-backend-module-keycloak@npm:3.24.0":
+  version: 3.24.0
+  resolution: "@backstage-community/plugin-catalog-backend-module-keycloak@npm:3.24.0"
   dependencies:
     "@backstage/backend-plugin-api": "npm:^1.10.0"
     "@backstage/catalog-model": "npm:^1.10.0"
     "@backstage/errors": "npm:^1.3.1"
     "@backstage/plugin-catalog-backend-module-logs": "npm:^0.1.25"
     "@backstage/plugin-catalog-node": "npm:^2.2.4"
-    "@keycloak/keycloak-admin-client": "npm:26.7.3"
+    "@keycloak/keycloak-admin-client": "npm:26.8.1"
     "@opentelemetry/api": "npm:^1.9.0"
     jsonwebtoken: "npm:^9.0.0"
     lodash: "npm:^4.17.21"
     p-limit: "npm:^6.1.0"
     uuid: "npm:^13.0.0"
-  checksum: 10c0/64ef28942c80d7bbab6792f8799e04c8e0f44fff521e55c293135af67a1d3a5d697f22bf0b8c043562f148cd0a180dd1e1b805dc96c82edf5eff61d37f3f862d
+  checksum: 10c0/622ea291fcdb98b9ead9bb656d6af78a8ddcc7bf6c94661c3a18ba599159131d214e5da42ef6b4dd496b7f246b91f4d27680317b6e3d822c58ead61f0c24253d
   languageName: node
   linkType: hard
 
@@ -1316,9 +1316,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/backend-defaults@npm:^0.19.0":
-  version: 0.19.0
-  resolution: "@backstage/backend-defaults@npm:0.19.0"
+"@backstage/backend-defaults@npm:^0.19.1":
+  version: 0.19.1
+  resolution: "@backstage/backend-defaults@npm:0.19.1"
   dependencies:
     "@aws-sdk/abort-controller": "npm:^3.347.0"
     "@aws-sdk/client-codecommit": "npm:^3.350.0"
@@ -1335,7 +1335,7 @@ __metadata:
     "@backstage/config-loader": "npm:^1.11.5"
     "@backstage/connections": "npm:^0.4.2"
     "@backstage/errors": "npm:^1.4.0"
-    "@backstage/integration": "npm:^2.2.0"
+    "@backstage/integration": "npm:^2.3.0"
     "@backstage/integration-aws-node": "npm:^0.2.4"
     "@backstage/plugin-auth-node": "npm:^0.7.8"
     "@backstage/plugin-events-node": "npm:^0.5.0"
@@ -1401,7 +1401,7 @@ __metadata:
       optional: true
     better-sqlite3:
       optional: true
-  checksum: 10c0/29cabf6f2e233063bc2630ed5c51837b63269437022c9e68090f6fb223f3deeafd737aa87646c63b86aeddf3530b9c27135c3410c4608659fb4ba88babc5f6cf
+  checksum: 10c0/cf6c1d3a77bdfaa22f41cb9faf37bb360f085d3122579f9976d1f736bc998cc86b34837780d72c83baaaec622960a36f124dfe07aa864c28ff5748903a58ad5f
   languageName: node
   linkType: hard
 
@@ -2170,6 +2170,37 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@backstage/core-app-api@npm:^1.20.8":
+  version: 1.20.8
+  resolution: "@backstage/core-app-api@npm:1.20.8"
+  dependencies:
+    "@backstage/config": "npm:^1.3.11"
+    "@backstage/core-plugin-api": "npm:^1.13.0"
+    "@backstage/types": "npm:^1.2.2"
+    "@backstage/ui": "npm:^0.20.0"
+    "@backstage/version-bridge": "npm:^1.1.0"
+    "@remix-run/router": "npm:^1.23.4"
+    "@types/prop-types": "npm:^15.7.3"
+    history: "npm:^5.0.0"
+    i18next: "npm:^22.4.15"
+    lodash: "npm:^4.17.21"
+    prop-types: "npm:^15.7.2"
+    react-aria-components: "npm:~1.17.0"
+    react-use: "npm:^17.2.4"
+    zen-observable: "npm:^0.10.0"
+    zod: "npm:^3.25.76 || ^4.0.0"
+  peerDependencies:
+    "@types/react": ^17.0.0 || ^18.0.0
+    react: ^17.0.0 || ^18.0.0
+    react-dom: ^17.0.0 || ^18.0.0
+    react-router-dom: ^6.30.2
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/101cf8543b792a68d72b43094d13df043575b469297d58dacc1d667a5a3d7cb4fa03f31ffbc1ab15e56d0549652c034667c20f54656322eb4b35811ff50badc2
+  languageName: node
+  linkType: hard
+
 "@backstage/core-compat-api@npm:^0.5.15":
   version: 0.5.15
   resolution: "@backstage/core-compat-api@npm:0.5.15"
@@ -2759,6 +2790,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@backstage/integration@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "@backstage/integration@npm:2.3.0"
+  dependencies:
+    "@azure/identity": "npm:^4.0.0"
+    "@azure/storage-blob": "npm:^12.5.0"
+    "@backstage/config": "npm:^1.3.11"
+    "@backstage/connections": "npm:^0.4.2"
+    "@backstage/errors": "npm:^1.4.0"
+    "@octokit/auth-app": "npm:^4.0.0"
+    "@octokit/rest": "npm:^19.0.3"
+    cross-fetch: "npm:^4.0.0"
+    git-url-parse: "npm:^15.0.0"
+    lodash: "npm:^4.17.21"
+    luxon: "npm:^3.0.0"
+    p-throttle: "npm:^4.1.1"
+  checksum: 10c0/2fa022b050300ab5b25d8961b4d45768b930d58dc2f6491d530f29d5ab2ea5f9bc95f27e6716e5a8191f66a1a56a438860f88a1abdafb95423f9f270ba37df59
+  languageName: node
+  linkType: hard
+
 "@backstage/module-federation-common@npm:^0.1.7":
   version: 0.1.7
   resolution: "@backstage/module-federation-common@npm:0.1.7"
@@ -3079,6 +3130,37 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@backstage/plugin-auth-backend@npm:^0.31.1":
+  version: 0.31.1
+  resolution: "@backstage/plugin-auth-backend@npm:0.31.1"
+  dependencies:
+    "@backstage/backend-plugin-api": "npm:^1.12.0"
+    "@backstage/catalog-model": "npm:^1.10.3"
+    "@backstage/config": "npm:^1.3.11"
+    "@backstage/errors": "npm:^1.4.0"
+    "@backstage/plugin-auth-node": "npm:^0.7.8"
+    "@backstage/plugin-catalog-node": "npm:^3.0.0"
+    "@backstage/types": "npm:^1.2.2"
+    "@google-cloud/firestore": "npm:^7.0.0"
+    connect-session-knex: "npm:^4.0.0"
+    cookie-parser: "npm:^1.4.5"
+    express: "npm:^4.22.0"
+    express-promise-router: "npm:^4.1.0"
+    express-session: "npm:^1.17.1"
+    ipaddr.js: "npm:^2.3.0"
+    jose: "npm:^6.1.0"
+    knex: "npm:^3.0.0"
+    lodash: "npm:^4.17.21"
+    luxon: "npm:^3.0.0"
+    matcher: "npm:^4.0.0"
+    minimatch: "npm:^11.0.1"
+    passport: "npm:^0.7.0"
+    zod: "npm:^3.25.76 || ^4.0.0"
+    zod-validation-error: "npm:^5.0.0"
+  checksum: 10c0/5176be22aa43668d1c439f6992aa6ecf5c5c4dcdc0eaca8c49ec81bf48884ac930bdff417158819951071b2b4a48efd66b46acd2a1c9f8f4a2f0f62e338fec94
+  languageName: node
+  linkType: hard
+
 "@backstage/plugin-auth-node@npm:^0.7.4, @backstage/plugin-auth-node@npm:^0.7.8":
   version: 0.7.8
   resolution: "@backstage/plugin-auth-node@npm:0.7.8"
@@ -3168,15 +3250,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-catalog-backend-module-github@npm:^0.14.2":
-  version: 0.14.2
-  resolution: "@backstage/plugin-catalog-backend-module-github@npm:0.14.2"
+"@backstage/plugin-catalog-backend-module-github@npm:^0.14.3":
+  version: 0.14.3
+  resolution: "@backstage/plugin-catalog-backend-module-github@npm:0.14.3"
   dependencies:
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/catalog-model": "npm:^1.10.3"
     "@backstage/config": "npm:^1.3.11"
     "@backstage/errors": "npm:^1.4.0"
-    "@backstage/integration": "npm:^2.2.0"
+    "@backstage/integration": "npm:^2.3.0"
     "@backstage/plugin-catalog-common": "npm:^1.2.2"
     "@backstage/plugin-catalog-node": "npm:^3.0.0"
     "@backstage/plugin-events-node": "npm:^0.5.0"
@@ -3192,7 +3274,7 @@ __metadata:
     lodash: "npm:^4.17.21"
     minimatch: "npm:^11.0.1"
     octokit: "npm:^3.0.0"
-  checksum: 10c0/a77dd99fadf3ba24b6630a44cb2ca5a246e8ed8452c0d9c5294199d1d6c687fea99094e39da91eb084ffecc7fa131458e1a37902ff402cb5276c7bff822ebaa2
+  checksum: 10c0/abd322f7f3223207ca3fb1ba4271e3389b0703bad140da429f41500c8be819f47ea9380af7ab27faea664715afba2f782cecf5910953d5a882213c2a57735aaa
   languageName: node
   linkType: hard
 
@@ -3272,7 +3354,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-catalog-backend@npm:^4.0.3, @backstage/plugin-catalog-backend@npm:^4.0.5":
+"@backstage/plugin-catalog-backend@npm:^4.0.3":
   version: 4.0.5
   resolution: "@backstage/plugin-catalog-backend@npm:4.0.5"
   dependencies:
@@ -3310,6 +3392,47 @@ __metadata:
     zod: "npm:^3.25.76 || ^4.0.0"
     zod-validation-error: "npm:^5.0.0"
   checksum: 10c0/4e4cd88087db5934779feaf0b1071bd67af705785072179e2e3fb4948b651f1674d2bdbcde958486515f482f497f330bd0a50f9fc3e7748759d60f4d49a7f88c
+  languageName: node
+  linkType: hard
+
+"@backstage/plugin-catalog-backend@npm:^4.0.6":
+  version: 4.0.6
+  resolution: "@backstage/plugin-catalog-backend@npm:4.0.6"
+  dependencies:
+    "@backstage/backend-openapi-utils": "npm:^0.7.4"
+    "@backstage/backend-plugin-api": "npm:^1.12.0"
+    "@backstage/catalog-client": "npm:^1.16.4"
+    "@backstage/catalog-model": "npm:^1.10.3"
+    "@backstage/config": "npm:^1.3.11"
+    "@backstage/errors": "npm:^1.4.0"
+    "@backstage/filter-predicates": "npm:^0.2.1"
+    "@backstage/integration": "npm:^2.3.0"
+    "@backstage/plugin-catalog-common": "npm:^1.2.2"
+    "@backstage/plugin-catalog-node": "npm:^3.0.0"
+    "@backstage/plugin-events-node": "npm:^0.5.0"
+    "@backstage/plugin-permission-common": "npm:^0.9.13"
+    "@backstage/plugin-permission-node": "npm:^0.11.6"
+    "@backstage/types": "npm:^1.2.2"
+    "@opentelemetry/api": "npm:^1.9.0"
+    ajv: "npm:^8.10.0"
+    ajv-errors: "npm:^3.0.0"
+    core-js: "npm:^3.6.5"
+    express: "npm:^4.22.0"
+    fast-json-stable-stringify: "npm:^2.1.0"
+    fs-extra: "npm:^11.2.0"
+    git-url-parse: "npm:^15.0.0"
+    glob: "npm:^14.0.0"
+    knex: "npm:^3.0.0"
+    lodash: "npm:^4.17.21"
+    luxon: "npm:^3.0.0"
+    minimatch: "npm:^11.0.1"
+    p-limit: "npm:^3.0.2"
+    prom-client: "npm:^15.0.0"
+    yaml: "npm:^2.0.0"
+    yn: "npm:^4.0.0"
+    zod: "npm:^3.25.76 || ^4.0.0"
+    zod-validation-error: "npm:^5.0.0"
+  checksum: 10c0/f18dc1efcad7ad72de285dd90d698d97bb1d623bcea40722ec0d193b6549957188dd440c437790b5bd82fa6ded8c839d8cce5dbec424b3bac54ff3598ab83dbb
   languageName: node
   linkType: hard
 
@@ -4196,22 +4319,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-scaffolder-backend@npm:^4.3.0":
-  version: 4.3.0
-  resolution: "@backstage/plugin-scaffolder-backend@npm:4.3.0"
+"@backstage/plugin-scaffolder-backend@npm:^4.3.1":
+  version: 4.3.1
+  resolution: "@backstage/plugin-scaffolder-backend@npm:4.3.1"
   dependencies:
     "@backstage/backend-openapi-utils": "npm:^0.7.4"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/catalog-model": "npm:^1.10.3"
     "@backstage/config": "npm:^1.3.11"
     "@backstage/errors": "npm:^1.4.0"
-    "@backstage/integration": "npm:^2.2.0"
+    "@backstage/integration": "npm:^2.3.0"
     "@backstage/plugin-catalog-node": "npm:^3.0.0"
     "@backstage/plugin-events-node": "npm:^0.5.0"
     "@backstage/plugin-permission-common": "npm:^0.9.13"
     "@backstage/plugin-permission-node": "npm:^0.11.6"
     "@backstage/plugin-scaffolder-common": "npm:^2.4.0"
-    "@backstage/plugin-scaffolder-node": "npm:^1.0.0"
+    "@backstage/plugin-scaffolder-node": "npm:^1.0.1"
     "@backstage/types": "npm:^1.2.2"
     "@types/luxon": "npm:^3.0.0"
     express: "npm:^4.22.0"
@@ -4233,7 +4356,7 @@ __metadata:
     zen-observable: "npm:^0.10.0"
     zod: "npm:^3.25.76 || ^4.0.0"
     zod-to-json-schema: "npm:^3.25.1"
-  checksum: 10c0/b7f9a74fd0d5c3c1032c1a4cc0423a3f09528ea8eb8753b128027a8c2fa06989c160c89864c9d7fb4b2e6da4dc4314073ff09f286aeba493216d8b04e9b3b62b
+  checksum: 10c0/88936c2f91c2150cf1a3ebf2532a8592bb938279ad2c13b13cb6d687bd95710f90edc10d31d9fb87aafab88a77132a0415ca5955a35d12b364008b6f5e02c4fd
   languageName: node
   linkType: hard
 
@@ -4321,6 +4444,40 @@ __metadata:
     "@backstage/backend-test-utils":
       optional: true
   checksum: 10c0/1a93470761169ce70f72ce4f73b065216f2668dde27bb5479b097929e82302b784b314415cde2574cbd5eafbcc11182eefaecede4855c717ac02e61ba554ad82
+  languageName: node
+  linkType: hard
+
+"@backstage/plugin-scaffolder-node@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "@backstage/plugin-scaffolder-node@npm:1.0.1"
+  dependencies:
+    "@backstage/backend-plugin-api": "npm:^1.12.0"
+    "@backstage/catalog-model": "npm:^1.10.3"
+    "@backstage/errors": "npm:^1.4.0"
+    "@backstage/integration": "npm:^2.3.0"
+    "@backstage/plugin-permission-common": "npm:^0.9.13"
+    "@backstage/plugin-permission-node": "npm:^0.11.6"
+    "@backstage/plugin-scaffolder-common": "npm:^2.4.0"
+    "@backstage/types": "npm:^1.2.2"
+    "@isomorphic-git/pgp-plugin": "npm:^0.0.7"
+    concat-stream: "npm:^2.0.0"
+    fs-extra: "npm:^11.2.0"
+    globby: "npm:^11.0.0"
+    isomorphic-git: "npm:^1.23.0"
+    jsonschema: "npm:^1.5.0"
+    lodash: "npm:^4.17.21"
+    p-limit: "npm:^3.1.0"
+    tar: "npm:^7.5.21"
+    winston: "npm:^3.2.1"
+    winston-transport: "npm:^4.7.0"
+    zod: "npm:^3.25.76 || ^4.0.0"
+    zod-to-json-schema: "npm:^3.25.1"
+  peerDependencies:
+    "@backstage/backend-test-utils": ^1.12.0
+  peerDependenciesMeta:
+    "@backstage/backend-test-utils":
+      optional: true
+  checksum: 10c0/f0a31c31e0d7e76151541d2e1184a32fa49ea2e1fc8c55f8dece807d9c4dea084d7009f11ecfa5cad3f022af666c3456566b1e2729fc963c193a0f20a1929595
   languageName: node
   linkType: hard
 
@@ -7099,9 +7256,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@keycloak/keycloak-admin-client@npm:26.7.3":
-  version: 26.7.3
-  resolution: "@keycloak/keycloak-admin-client@npm:26.7.3"
+"@keycloak/keycloak-admin-client@npm:26.8.1":
+  version: 26.8.1
+  resolution: "@keycloak/keycloak-admin-client@npm:26.8.1"
   dependencies:
     "@microsoft/kiota-abstractions": "npm:1.0.0-preview.103"
     "@microsoft/kiota-http-fetchlibrary": "npm:1.0.0-preview.103"
@@ -7111,7 +7268,7 @@ __metadata:
     "@microsoft/kiota-serialization-text": "npm:1.0.0-preview.103"
     camelize-ts: "npm:^3.0.0"
     url-template: "npm:^3.1.1"
-  checksum: 10c0/39c967ca39589fa99de60d6eab8626cd032c3ab7ea5e1bcd7bf17cebf109843cb1b7daa057a9e8a74138bba7f8ea0eec28ec0874a9fef2b2011d963fa8d0a60a
+  checksum: 10c0/c026e12d0be2a719fe451c1b1b25fbe313884ea0a24bb41a2ae6b54e23312cf8cf0bcc57f7d6a46bd95dc59e15d7b2ffc846a9e52b40a63d3a2118e719ca049e
   languageName: node
   linkType: hard
 
@@ -11892,12 +12049,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/user-event@npm:^14.6.10":
-  version: 14.6.12
-  resolution: "@testing-library/user-event@npm:14.6.12"
+"@testing-library/user-event@npm:^14.6.13":
+  version: 14.6.13
+  resolution: "@testing-library/user-event@npm:14.6.13"
   peerDependencies:
     "@testing-library/dom": ">=7.21.4"
-  checksum: 10c0/6b5b1c8219a17b00d6fcc968f9d257a62d3be3a5fa05b9373d26a965e272613f8a58c3d716b8ba226741fd1c77ecced6db23118020813ed2731e73ab944edbe3
+  checksum: 10c0/29cb1c17275ac8b0be3800fbcbcfd3b87c2fc7134aa91df4dc404e3962c4204e720c2286d654d15669eb9e0ee9428a9e246e162149ef9704ea6082b5e303ba85
   languageName: node
   linkType: hard
 
@@ -13695,7 +13852,7 @@ __metadata:
   dependencies:
     "@backstage-community/plugin-tech-radar": "npm:^1.24.0"
     "@backstage/cli": "npm:^0.36.8"
-    "@backstage/core-app-api": "npm:^1.20.7"
+    "@backstage/core-app-api": "npm:^1.20.8"
     "@backstage/core-components": "npm:^0.18.16"
     "@backstage/core-plugin-api": "npm:^1.13.0"
     "@backstage/frontend-defaults": "npm:^0.5.8"
@@ -13729,7 +13886,7 @@ __metadata:
     "@testing-library/dom": "npm:^10.0.0"
     "@testing-library/jest-dom": "npm:^7.0.1"
     "@testing-library/react": "npm:^16.0.0"
-    "@testing-library/user-event": "npm:^14.6.10"
+    "@testing-library/user-event": "npm:^14.6.13"
     "@types/react-dom": "npm:^18.3.0"
     cross-env: "npm:10.1.0"
     react: "npm:^18.3.1"
@@ -14313,21 +14470,21 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "backend@workspace:packages/backend"
   dependencies:
-    "@backstage-community/plugin-auth-backend-module-keycloak-provider": "npm:^0.6.0"
-    "@backstage-community/plugin-catalog-backend-module-keycloak": "npm:3.23.1"
-    "@backstage/backend-defaults": "npm:^0.19.0"
+    "@backstage-community/plugin-auth-backend-module-keycloak-provider": "npm:^0.6.1"
+    "@backstage-community/plugin-catalog-backend-module-keycloak": "npm:3.24.0"
+    "@backstage/backend-defaults": "npm:^0.19.1"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/cli": "npm:^0.36.8"
     "@backstage/config": "npm:^1.3.11"
     "@backstage/plugin-app-backend": "npm:^0.5.20"
-    "@backstage/plugin-auth-backend": "npm:^0.31.0"
+    "@backstage/plugin-auth-backend": "npm:^0.31.1"
     "@backstage/plugin-auth-backend-module-github-provider": "npm:^0.5.9"
     "@backstage/plugin-auth-backend-module-guest-provider": "npm:^0.2.25"
     "@backstage/plugin-auth-backend-module-oauth2-provider": "npm:^0.4.21"
     "@backstage/plugin-auth-backend-module-oidc-provider": "npm:^0.4.23"
     "@backstage/plugin-auth-node": "npm:^0.7.8"
-    "@backstage/plugin-catalog-backend": "npm:^4.0.5"
-    "@backstage/plugin-catalog-backend-module-github": "npm:^0.14.2"
+    "@backstage/plugin-catalog-backend": "npm:^4.0.6"
+    "@backstage/plugin-catalog-backend-module-github": "npm:^0.14.3"
     "@backstage/plugin-catalog-backend-module-logs": "npm:^0.1.28"
     "@backstage/plugin-catalog-backend-module-scaffolder-entity-model": "npm:^0.2.26"
     "@backstage/plugin-catalog-node": "npm:^3.0.0"
@@ -14339,10 +14496,10 @@ __metadata:
     "@backstage/plugin-permission-common": "npm:^0.9.13"
     "@backstage/plugin-permission-node": "npm:^0.11.6"
     "@backstage/plugin-proxy-backend": "npm:^0.6.20"
-    "@backstage/plugin-scaffolder-backend": "npm:^4.3.0"
+    "@backstage/plugin-scaffolder-backend": "npm:^4.3.1"
     "@backstage/plugin-scaffolder-backend-module-github": "npm:^0.10.4"
     "@backstage/plugin-scaffolder-backend-module-notifications": "npm:^0.1.28"
-    "@backstage/plugin-scaffolder-node": "npm:^1.0.0"
+    "@backstage/plugin-scaffolder-node": "npm:^1.0.1"
     "@backstage/plugin-search-backend": "npm:^2.1.9"
     "@backstage/plugin-search-backend-module-catalog": "npm:^0.3.21"
     "@backstage/plugin-search-backend-module-pg": "npm:^0.5.61"
